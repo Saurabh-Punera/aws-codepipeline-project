@@ -1,0 +1,12 @@
+version: 0.2
+phases:
+  build:
+    commands:
+      - test -f index.html
+      - test -f style.css
+      - echo "Checks passed"
+artifacts:
+  files:
+    - index.html
+    - error.html
+    - style.css

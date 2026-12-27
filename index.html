@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShipIt: a DevOps demo site</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>From commit to live, without the manual steps</h1>
+  <p>ShipIt is a demo site, deployed with AWS CodePipeline.</p>
+  <p class="version">Release version 1.0</p>
+</header>
+<main>
+  <h2>The pipeline</h2>
+  <ol class="pipe">
+    <li><h3>Source</h3><p>A new zip lands in a versioned S3 bucket.</p></li>
+    <li><h3>Build</h3><p>CodeBuild checks the files. This stage is optional.</p></li>
+    <li><h3>Deploy</h3><p>The files are copied to the website bucket.</p></li>
+  </ol>
+  <h2>DevOps practices</h2>
+  <dl>
+    <dt>Continuous integration</dt><dd>Merge small changes often and test each one.</dd>
+    <dt>Continuous delivery</dt><dd>Keep every build ready to release.</dd>
+    <dt>Infrastructure as code</dt><dd>Define servers and services in versioned files.</dd>
+    <dt>Monitoring</dt><dd>Watch logs and metrics, then fix what they show.</dd>
+  </dl>
+</main>
+<footer>Dummy project for practice.</footer>
+</body>
+</html>

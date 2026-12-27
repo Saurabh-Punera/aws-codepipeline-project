@@ -1,0 +1,11 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,sans-serif;line-height:1.6;color:#132238;background:#f5f8fc}
+header{background:#14365c;color:#fff;padding:4rem 6vw}
+h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.15;max-width:18ch;margin:0 0 1rem}
+.version{display:inline-block;background:#ffc53d;color:#132238;padding:.3rem .9rem;border-radius:4px;font-weight:600}
+main{max-width:900px;margin:auto;padding:2rem 6vw}
+.pipe{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:1rem}
+.pipe li{flex:1 1 200px;border-top:6px solid #1f8a70;background:#fff;padding:0 1rem}
+dt{font-weight:700;margin-top:1rem}
+dd{margin:0}
+footer{text-align:center;padding:2rem;color:#52627a}
